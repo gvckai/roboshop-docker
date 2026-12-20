@@ -1,0 +1,28 @@
+service:
+  mongodb: 
+    imagre: mongodb:1.0.0 # docker build -t mongodb:1.0.0 .
+    build: ./mongodb # Dockerfile exists in this folder
+    container_name: mongodb
+  
+  catalogue:
+    image: catalogue:1.0.0 
+    build: ./catalogue
+    container_name: catalogue
+    depends_on:
+      - mongodb
+  redis:
+    image: redies:7.4.12
+    container_name: redis
+    depends_on:
+      - redis
+      - mongodb
+  user:
+    image: user:1.0.0
+    build: ./user
+    container_name: user
+  
+
+networks:
+ default:
+  driver: bridge
+  name: roboshop 
