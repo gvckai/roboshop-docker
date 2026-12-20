@@ -11,7 +11,7 @@ services:
     depends_on:
       - mongodb
   redis:
-    image: redies:7.4.12
+    image: redis:7.4.12
     container_name: redis
     depends_on:
       - redis
