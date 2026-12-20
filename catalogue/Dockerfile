@@ -1,8 +1,12 @@
+# install nodejs
 FROM node:24.23.0
 EXPOSE 8080
+# create app directory moves inside /app
 WORKDIR /app
+# download code
 COPY package.json ./
 COPY *.js ./
+# install dependencies
 RUN npm install
 ENV MONGO_URL="mongodb://mongodb:27017/catalogue"
 CMD ["node", "server.js"]
