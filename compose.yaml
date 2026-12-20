@@ -3,7 +3,6 @@ services:
     image: mongodb:1.0.0 # docker build -t mongodb:1.0.0 .
     build: ./mongodb # Dockerfile exists in this folder
     container_name: mongodb
-  
   catalogue:
     image: catalogue:1.0.0 
     build: ./catalogue
@@ -13,7 +12,6 @@ services:
   redis:
     image: redis:7.4.12
     container_name: redis
-    
   user:
     image: user:1.0.0
     build: ./user
@@ -50,8 +48,8 @@ services:
     image: rabbitmq:3.13
     container_name: rabbitmq
     environment:
-    RABBITMQ_DEFAULT_USER: roboshop
-    RABBITMQ_DEFAULT_PASS: roboshop123
+      RABBITMQ_DEFAULT_USER: "roboshop"
+      RABBITMQ_DEFAULT_PASS: "roboshop123"
 
   payment:
     build: ./payment
