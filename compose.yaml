@@ -1,6 +1,6 @@
 services:
   mongodb: 
-    imagre: mongodb:1.0.0 # docker build -t mongodb:1.0.0 .
+    image: mongodb:1.0.0 # docker build -t mongodb:1.0.0 .
     build: ./mongodb # Dockerfile exists in this folder
     container_name: mongodb
   
