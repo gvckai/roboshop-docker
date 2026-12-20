@@ -65,7 +65,7 @@ payment:
     AMQP_USER: "roboshop"
     AMQP_PASS: "roboshop123"
   depends_on:
-    -rabbitmq
+    - rabbitmq
 # docker network create roboshop
 networks:
  default:
